@@ -2,7 +2,8 @@
 
 **Feature:** `watch-auction-platform`  
 **Источники:** PRD v3, TDD §1–14  
-**Файл плана:** `impl-watch-auction-platform.md`
+**Файл плана:** `impl-watch-auction-platform.md`  
+**Автор:** nicksapunov
 
 ---
 
